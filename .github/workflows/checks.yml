@@ -1,6 +1,6 @@
 # On every pull request and on main: the book builds with the pinned mdBook (`./build.sh`, as the
 # testnet server builds it), every link between its pages and every #fragment resolves, and no em
-# dash has crept into the text (CLAUDE.md's rule).
+# dash has crept into the text (see README.md).
 #
 # Not checked here: links to other sites. They point at the live testnet's pages, and a check
 # that fails whenever a public page is slow would be read as noise.
@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: no em dashes
         run: |
-          if grep -rn '—' src/; then echo "CLAUDE.md: no em dashes"; exit 1; fi
+          if grep -rn '—' src/; then echo "README.md: no em dashes"; exit 1; fi
       - run: ./build.sh
       - name: links between pages
         uses: lycheeverse/lychee-action@v2

@@ -44,7 +44,9 @@ pulls this repository, builds it and installs the result in `/srv/docs`.
 
 - Write for someone who arrived today: the present tense, what each thing is and how to
   use it. No history, no version numbers, no "new" or "soon".
+- No em dashes and no definition by negation; say what a thing is directly.
 - Name only what the site's front page offers. A product the site does not list publicly
-  has no page and no mention here.
+  has no page, mention or link here.
 - The network is Sequentia; its token is the Sequence token (SEQ, tSEQ on the testnet).
-- Check every menu name, command and limit against the product itself before writing it.
+- Check every menu name, command, limit and amount against the product's code or its live
+  page before writing it.
